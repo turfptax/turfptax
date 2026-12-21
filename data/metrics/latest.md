@@ -1,6 +1,6 @@
 # Portfolio metrics
 
-_Generated 2026-12-15 05:19 UTC_
+_Generated 2026-12-21 17:58 UTC_
 
 ## Totals
 
@@ -23,7 +23,7 @@ _Generated 2026-12-15 05:19 UTC_
 
 ## Recently active (10)
 
-- 2026-12-15 · [`turfptax`](https://github.com/turfptax/turfptax) · Python
+- 2026-12-21 · [`turfptax`](https://github.com/turfptax/turfptax) · Python
 - 2026-11-24 · [`cortex-desktop`](https://github.com/turfptax/cortex-desktop) · TypeScript
 - 2026-11-04 · [`ugit`](https://github.com/turfptax/ugit) · Python
 - 2026-11-01 · [`bugout-monitor`](https://github.com/turfptax/bugout-monitor) · TypeScript
