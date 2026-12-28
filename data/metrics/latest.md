@@ -1,16 +1,16 @@
 # Portfolio metrics
 
-_Generated 2026-12-21 17:58 UTC_
+_Generated 2026-12-28 19:13 UTC_
 
 ## Totals
 
 - Public own repos: **47** (36 active, 11 archived)
 - Public forks: **3**
-- Total stars across own repos: **239**
+- Total stars across own repos: **240**
 
 ## Top by stars
 
-- [`ugit`](https://github.com/turfptax/ugit) - **146★**
+- [`ugit`](https://github.com/turfptax/ugit) - **147★**
 - [`openmuscle`](https://github.com/turfptax/openmuscle) - **47★**
 - [`ESP32Watch`](https://github.com/turfptax/ESP32Watch) - **10★**
 - [`micropython-st7735s-tutorial`](https://github.com/turfptax/micropython-st7735s-tutorial) - **9★**
@@ -23,7 +23,7 @@ _Generated 2026-12-21 17:58 UTC_
 
 ## Recently active (10)
 
-- 2026-12-21 · [`turfptax`](https://github.com/turfptax/turfptax) · Python
+- 2026-12-28 · [`turfptax`](https://github.com/turfptax/turfptax) · Python
 - 2026-11-24 · [`cortex-desktop`](https://github.com/turfptax/cortex-desktop) · TypeScript
 - 2026-11-04 · [`ugit`](https://github.com/turfptax/ugit) · Python
 - 2026-11-01 · [`bugout-monitor`](https://github.com/turfptax/bugout-monitor) · TypeScript
