@@ -53,7 +53,7 @@ A small library for over-the-air firmware updates from a GitHub repo. Widely use
 ## Latest activity
 
 <!-- ACTIVITY:START -->
-_Auto-updated 2027-01-01 · top 5 most recently pushed repos_
+_Auto-updated 2027-01-02 · top 5 most recently pushed repos_
 
 - [`turntable-firmware`](https://github.com/turfptax/turntable-firmware) · `Python` - MicroPython firmware for a lab turntable (XIAO ESP32S3 + TMC2209), updated over Wi-Fi with ugit
 - [`cortex-desktop`](https://github.com/turfptax/cortex-desktop) · `TypeScript` - Cortex Hub desktop app: system tray + browser UI for your AI companion Pi
